@@ -155,7 +155,7 @@ const PRECIOS={uno:'200',dos:'400',escuela:'500'};
 const wa=k=>`https://wa.me/${WA}?text=`+encodeURIComponent(k==='general'?'Hola, quiero información sobre el Programa Analítico 2026-2027 para Telesecundaria.':'Hola, me interesa el Programa Analítico 2026-2027 para Telesecundaria, paquete '+k+'. ¿Cómo puedo obtenerlo?');
 document.querySelectorAll('[data-wa]').forEach(a=>{a.href=wa(a.dataset.wa);a.target='_blank';a.rel='noopener'});
 document.querySelectorAll('[data-precio]').forEach(d=>{const p=PRECIOS[d.dataset.precio];if(p)d.innerHTML='<span class="price"><sup>$</sup>'+p+'</span> MXN'});
-const m=['Word editable, un documento por grado','Hecho con la información de tu escuela','Contenidos y PDA oficiales de la SEP','Fechas del calendario SEP 2026–2027','2 generaciones por folio'];
+const m=['Word editable, un documento por grado','Hecho con la información de tu escuela','Contenidos y PDA oficiales de la SEP','Fechas del calendario SEP 2026–2027'];
 document.getElementById('mq').innerHTML=[...m,...m].map(s=>`<span>${s}</span><i>✱</i>`).join('');
 const cs=document.getElementById('cs'),st=()=>cs.firstElementChild.offsetWidth+18;
 pv.onclick=()=>cs.scrollBy({left:-st(),behavior:'smooth'});nx.onclick=()=>cs.scrollBy({left:st(),behavior:'smooth'});
